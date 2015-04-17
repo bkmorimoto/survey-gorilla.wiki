@@ -3,7 +3,7 @@
 * user.surveys_taken
 * user.surveys_created
 * survey.creator
-* survey.question
+* survey.questions
 * question.survey
 * survey.takers
 * question.choices
